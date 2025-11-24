@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="AichaMasmoudi_DAR_Activite6-1_Client:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/AichaMasmoudi_DAR_Activite6_1_Client_jar</output-path>
+    <root id="archive" name="AichaMasmoudi_DAR_Activite6-1_Client.jar">
+      <element id="module-output" name="AichaMasmoudi_DAR_Activite6-1_Client" />
+    </root>
+  </artifact>
+</component>
